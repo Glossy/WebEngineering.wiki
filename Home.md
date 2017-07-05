@@ -1,12 +1,22 @@
+#WebEngineering
 # SiQin
 ---
-
-<br>
 
 # Submittion of homework
 
 ## Task1_组建项目团队
 - [Task1_组建项目团队](https://github.com/Glossy/WebEngineering/blob/master/docs/%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%AE%E4%B9%A6.docx)
+- 团队成员
+        - [吴天成(队长)](https://github.com/Glossy)
+        - [徐欣能](https://github.com/TryFire)
+        - [王宇宸](https://github.com/ToxicantOvO)
+        - [蔡弘扬](https://github.com/ArchibaldOS)
+        - [高胜寒](https://github.com/865699871Gao)
+        - [王承晖](https://github.com/dzdreamer)
+        - [龙鹏](https://github.com/Long52147Peng)
+        - [叶镇滔](https://github.com/yzt1995)
+
+
 
 ## Task2_项目建议书
 - [Task2_项目建议书](https://github.com/Glossy/WebEngineering/blob/master/docs/%E5%8F%B8%E7%A7%A6-%E9%A1%B9%E7%9B%AE%E9%9C%80%E6%B1%82%E6%8A%A5%E5%91%8A.docx)
