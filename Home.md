@@ -5,7 +5,7 @@
 # Submittion of homework
 
 ## Task1_组建项目团队
-- [Task1_组建项目团队](https://github.com/Glossy/WebEngineering/blob/master/docs/%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%AE%E4%B9%A6.docx)
+- [Task1_组建项目团队](https://github.com/Glossy/WebEngineering)
 - 团队成员
 	- [吴天成(队长)](https://github.com/Glossy)
 	- [徐欣能](https://github.com/TryFire)
